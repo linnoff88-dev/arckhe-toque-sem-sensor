@@ -1,6 +1,6 @@
 # 🪶 Toque sem Sensor
 
-[![Toque sem Sensor](guia/assets/banner.jpg)](https://inematds.github.io/toque-sem-sensor/guia/)
+[![Toque sem Sensor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,14 +8,14 @@
 
 Toque sem Sensor é um simulador grátis que mostra como um robô sente que encostou numa pena sem ter sensor na ponta do dedo. Você escolhe o objeto e o tipo de mão, fecha o dedo e olha a corrente elétrica do motor: quando ela sobe, é sinal de toque. Serve para quem viu o vídeo da mão de robô e ficou curioso, para professor e para quem gosta de montar coisas. Precisa só de um navegador. É um modelo simplificado, com medidas de exemplo: não é o programa de um robô real.
 
-📖 **Guia de uso:** https://inematds.github.io/toque-sem-sensor/guia/ · 🕹️ **Simulador:** https://inematds.github.io/toque-sem-sensor/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
+📖 **Guia de uso:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/ · 🕹️ **Simulador:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
 🎬 Vídeo: [Este robô sente uma pena sem sensor de toque](https://www.youtube.com/watch?v=YsVpIR93ZB0) (Short)
 
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
 ```text
-Leia o repositório https://github.com/inematds/toque-sem-sensor (o README e o arquivo kit/tato.js).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-toque-sem-sensor (o README e o arquivo kit/tato.js).
 Me explique em linguagem simples como a subida da corrente do motor mostra que o dedo encostou em algo.
 Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
 Depois, me ajude a criar um objeto novo no simulador, como um ovo, e a achar o limite que não quebra.
@@ -31,7 +31,7 @@ Este kit serve para você entender, mexendo na tela, como um robô sente uma pen
 
 **O simulador**
 
-- **[Dedo que fecha na tela](https://inematds.github.io/toque-sem-sensor/kit/)**: mostra o motor, o cabo, o objeto e a linha da corrente.
+- **[Dedo que fecha na tela](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/)**: mostra o motor, o cabo, o objeto e a linha da corrente.
 - **Três objetos**: pena, copo de plástico e porca de aço.
 - **Duas mãos**: uma em que o empurrão volta até o motor e uma dura.
 - **Limite automático**: o programa mede o tremor no ar e escolhe quando parar.
@@ -52,7 +52,7 @@ Este kit serve para você entender, mexendo na tela, como um robô sente uma pen
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar | `git clone https://github.com/inematds/toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
+| 1 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
 | 2 | Conferir a conta | `node --test tests/tato.test.js` → 11 testes passando | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` no navegador (não precisa de servidor) | 🧠 |
 | 4 | Experimentar | mudar uma medida em `MAOS` ou `OBJETOS`, no `kit/tato.js`, e recarregar a página | 🧠 |
@@ -87,4 +87,4 @@ Não controla motor de verdade, não simula cinco dedos nem objeto que escorrega
 
 A ideia vem da mão da Kyber Labs, empresa do Brooklyn: 20 motores no antebraço, 40 cabos e cinco dedos. Ela é um protótipo; em 26/12/2026 não encontramos número publicado de força nem de acerto. A empresa não participou deste kit. As imagens do guia são ilustrações feitas com IA.
 
-Conteúdo aberto do [INEMA.CLUB](https://inema.club). Licença no arquivo [LICENSE](LICENSE).
+Conteúdo aberto do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-toque-sem-sensor). Licença no arquivo [LICENSE](LICENSE).

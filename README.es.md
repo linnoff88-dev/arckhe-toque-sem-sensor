@@ -1,6 +1,6 @@
 # 🪶 Toque sem Sensor
 
-[![Toque sem Sensor](guia/assets/banner-es.jpg)](https://inematds.github.io/toque-sem-sensor/guia/es/)
+[![Toque sem Sensor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,14 +8,14 @@
 
 Toque sem Sensor (Tacto sin Sensor) es un simulador gratis que muestra cómo un robot siente que tocó una pluma sin tener un sensor en la punta del dedo. Tú eliges el objeto y el tipo de mano, cierras el dedo y miras la corriente eléctrica del motor. Cuando la corriente sube, es señal de contacto. Sirve para quien vio el video de la mano robótica y sintió curiosidad, para docentes y para quien disfruta armar cosas. Solo necesitas un navegador. Es un modelo simplificado, con medidas de ejemplo: no es el programa de un robot real.
 
-📖 **Guía de uso:** https://inematds.github.io/toque-sem-sensor/guia/es/ · 🕹️ **Simulador:** https://inematds.github.io/toque-sem-sensor/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
+📖 **Guía de uso:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/es/ · 🕹️ **Simulador:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
 🎬 Video: [Este robot siente una pluma sin sensor de tacto](https://www.youtube.com/watch?v=YsVpIR93ZB0) (Short) (en portugués)
 
 **Pedido para pegar en tu IA (Claude Code o Codex):**
 
 ```text
-Lee el repositorio https://github.com/inematds/toque-sem-sensor (el README y el archivo kit/tato.js).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-toque-sem-sensor (el README y el archivo kit/tato.js).
 Explícame en lenguaje sencillo cómo la subida de la corriente del motor muestra que el dedo tocó algo.
 No instales ni cambies nada antes de que yo diga que sí. Cuando diga que sí, descarga el kit, ejecuta las pruebas y muestra que pasaron.
 Después, ayúdame a crear un objeto nuevo en el simulador, como un huevo, y a encontrar el límite que no lo rompe.
@@ -31,7 +31,7 @@ Este kit sirve para que entiendas, probando en la pantalla, cómo un robot sient
 
 **El simulador**
 
-- **[Dedo que se cierra en la pantalla](https://inematds.github.io/toque-sem-sensor/kit/?lang=es)**: muestra el motor, el cable, el objeto y la línea de la corriente.
+- **[Dedo que se cierra en la pantalla](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/?lang=es)**: muestra el motor, el cable, el objeto y la línea de la corriente.
 - **Tres objetos**: pluma, vaso de plástico y tuerca de acero.
 - **Dos manos**: una en la que el empuje regresa hasta el motor y una dura.
 - **Límite automático**: el programa mide el temblor en el aire y elige cuándo parar.
@@ -52,7 +52,7 @@ Este kit sirve para que entiendas, probando en la pantalla, cómo un robot sient
 
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
-| 1 | Descargar | `git clone https://github.com/inematds/toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
+| 1 | Descargar | `git clone https://github.com/linnoff88-dev/arckhe-toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
 | 2 | Revisar el cálculo | `node --test tests/tato.test.js` → 11 pruebas aprobadas | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` en el navegador (no necesita servidor) | 🧠 |
 | 4 | Experimentar | cambiar una medida en `MAOS` u `OBJETOS`, en `kit/tato.js`, y recargar la página | 🧠 |
@@ -87,4 +87,4 @@ No controla un motor de verdad, no simula cinco dedos ni un objeto que se resbal
 
 La idea viene de la mano de Kyber Labs, una empresa de Brooklyn: 20 motores en el antebrazo, 40 cables y cinco dedos. Es un prototipo; al 26/12/2026 no encontramos cifras publicadas de fuerza ni de aciertos. La empresa no participó en este kit. Las imágenes de la guía son ilustraciones hechas con IA.
 
-Contenido abierto de [INEMA.CLUB](https://inema.club). Licencia en el archivo [LICENSE](LICENSE).
+Contenido abierto de [ARCKHÉ AI](https://arckhe). Licencia en el archivo [LICENSE](LICENSE).

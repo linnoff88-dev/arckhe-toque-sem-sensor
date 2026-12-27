@@ -1,4 +1,4 @@
-/* tato.js — sentir o toque só pela corrente do motor (modelo simplificado, INEMA).
+/* tato.js — sentir o toque só pela corrente do motor (modelo simplificado, ARCKHÉ AI).
  *
  * Um dedo fecha devagar. O motor gasta uma corrente para mover o dedo no ar. Quando o dedo encosta em algo,
  * a coisa empurra de volta, o motor faz mais força e a corrente sobe. O programa só vê a corrente:

@@ -1,6 +1,6 @@
 # 🪶 Toque sem Sensor
 
-[![Toque sem Sensor](guia/assets/banner-en.jpg)](https://inematds.github.io/toque-sem-sensor/guia/en/)
+[![Toque sem Sensor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,14 +8,14 @@
 
 Toque sem Sensor (Touch without a Sensor) is a free simulator. It shows how a robot feels that it has touched a feather with no sensor on its fingertip. You pick the object and the type of hand, close the finger and watch the motor's electric current: when it rises, that is a sign of touch. It is for anyone who saw the robot hand video and got curious, for teachers and for people who like to build things. All you need is a browser. It is a simplified model, with example measurements: it is not the program of a real robot.
 
-📖 **User guide:** https://inematds.github.io/toque-sem-sensor/guia/en/ · 🕹️ **Simulator:** https://inematds.github.io/toque-sem-sensor/kit/?lang=en · 🛠️ **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
+📖 **User guide:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/guia/en/ · 🕹️ **Simulator:** https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/?lang=en · 🛠️ **Build from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
 🎬 Video: [This robot feels a feather without a touch sensor](https://www.youtube.com/watch?v=YsVpIR93ZB0) (Short) (in Portuguese)
 
 **Request to paste into your AI (Claude Code or Codex):**
 
 ```text
-Read the repository https://github.com/inematds/toque-sem-sensor (the README and the file kit/tato.js).
+Read the repository https://github.com/linnoff88-dev/arckhe-toque-sem-sensor (the README and the file kit/tato.js).
 Explain to me in simple language how the rise in motor current shows that the finger has touched something.
 Do not install or change anything before I say yes. Once I say yes, download the kit, run the tests and show me that they passed.
 Then help me create a new object in the simulator, such as an egg, and find the limit that does not break it.
@@ -31,7 +31,7 @@ This kit helps you understand, by playing on screen, how a robot feels a feather
 
 **The simulator**
 
-- **[Finger that closes on screen](https://inematds.github.io/toque-sem-sensor/kit/?lang=en)**: shows the motor, the cable, the object and the current line.
+- **[Finger that closes on screen](https://linnoff88-dev.github.io/arckhe-toque-sem-sensor/kit/?lang=en)**: shows the motor, the cable, the object and the current line.
 - **Three objects**: feather, plastic cup and steel nut.
 - **Two hands**: one where the push travels back to the motor and a stiff one.
 - **Automatic limit**: the program measures the jitter in the air and chooses when to stop.
@@ -52,7 +52,7 @@ This kit helps you understand, by playing on screen, how a robot feels a feather
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download | `git clone https://github.com/inematds/toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
+| 1 | Download | `git clone https://github.com/linnoff88-dev/arckhe-toque-sem-sensor && cd toque-sem-sensor` | 🧠 |
 | 2 | Check the math | `node --test tests/tato.test.js` → 11 tests passing | ⚙️ |
 | 3 | Open | open `kit/index.html` in the browser (no server needed) | 🧠 |
 | 4 | Experiment | change a measurement in `MAOS` or `OBJETOS`, in `kit/tato.js`, and reload the page | 🧠 |
@@ -87,4 +87,4 @@ It does not control a real motor, and it does not simulate five fingers or an ob
 
 The idea comes from the hand made by Kyber Labs, a company in Brooklyn: 20 motors in the forearm, 40 cables and five fingers. It is a prototype; as of 26/12/2026 we found no published figure for force or success rate. The company did not take part in this kit. The images in the guide are illustrations made with AI.
 
-Open content from [INEMA.CLUB](https://inema.club). License in the [LICENSE](LICENSE) file.
+Open content from [ARCKHÉ AI](https://arckhe). License in the [LICENSE](LICENSE) file.
